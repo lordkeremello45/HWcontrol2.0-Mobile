@@ -1,0 +1,9 @@
+{
+  "@@locale": "tr",
+  "appTitle": "HWcontrol",
+  "appSubtitle": "Mobil İzleme",
+  "navigationOverview": "Genel Bakış",
+  "navigationHardware": "Donanım",
+  "navigationDevices": "Cihazlar",
+  "navigationSettings": "Ayarlar"
+}
