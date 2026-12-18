@@ -1,0 +1,9 @@
+{
+  "@@locale": "en",
+  "appTitle": "HWcontrol",
+  "appSubtitle": "Mobile Monitor",
+  "navigationOverview": "Overview",
+  "navigationHardware": "Hardware",
+  "navigationDevices": "Devices",
+  "navigationSettings": "Settings"
+}
