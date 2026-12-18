@@ -5,7 +5,6 @@ import '../features/dashboard/dashboard_screen.dart';
 import '../features/hardware/hardware_screen.dart';
 import '../features/devices/devices_screen.dart';
 import '../features/settings/settings_screen.dart';
-import 'app_config.dart';
 import 'app_theme.dart';
 
 class HWcontrolMobileApp extends StatelessWidget {
